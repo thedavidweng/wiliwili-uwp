@@ -1,3 +1,17 @@
+> [!IMPORTANT]
+> **本仓库已合并并归档，请移步至统一仓库：[`thedavidweng/wiliwili-plus`](https://github.com/thedavidweng/wiliwili-plus)**
+>
+> 由于 GitHub 不支持在两个独立仓库之间自动跳转，以及原上游依赖 `ikas-mc/wiliwili` 已失效，UWP / Xbox 移植构建已完整并入 [`thedavidweng/wiliwili-plus`](https://github.com/thedavidweng/wiliwili-plus) 的 [`platform/uwp/`](https://github.com/thedavidweng/wiliwili-plus/tree/main/platform/uwp) 目录，直接复用同源核心代码。
+>
+> - **新仓库主页**：https://github.com/thedavidweng/wiliwili-plus
+> - **UWP 源码与构建目录**：https://github.com/thedavidweng/wiliwili-plus/tree/main/platform/uwp
+> - **最新下载（Releases / CI 构建产物）**：[Releases](https://github.com/thedavidweng/wiliwili-plus/releases) | [UWP Build X64 Actions](https://github.com/thedavidweng/wiliwili-plus/actions/workflows/uwp.yml)
+> - **问题反馈（Issues）**：https://github.com/thedavidweng/wiliwili-plus/issues
+>
+> 新仓库已包含 **丝滑滚动弹幕修复（VSync 帧时钟、亚像素 NanoVG 渲染与非阻塞 mpv 渲染）** 及后续跨平台增强特性。
+
+---
+
 <p align="center">
     <img src="https://raw.githubusercontent.com/xfangfang/wiliwili/refs/heads/yoga/resources/svg/cn.xfangfang.wiliwili.svg" alt="logo" height="128" width="128"/>
 </p>
